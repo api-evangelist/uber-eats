@@ -1,4 +1,4 @@
-# Uber Eats (uber-eats)
+# Uber Eats
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -76,421 +76,221 @@ delivery, refunds, pick-and-pack, and webhook notifications. All APIs
 are RESTful, JSON, and gated by OAuth 2.0 client credentials issued
 from the Uber Developer Portal.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/uber-eats/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/uber-eats/refs/heads/main/apis.yml)
+**Areas:** Uber Eats · Uber Direct · Food Delivery · Last Mile Delivery · Restaurant · Menus · Order · Fulfillment · Couriers · Authentication · Delivery
 
-## Scope
+## Uber Eats on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** Partner
+Everything profiled for Uber Eats is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uber-eats/](https://apis.io/providers/uber-eats/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (15)
 
-- Uber Eats
-- Uber Direct
-- Food Delivery
-- Last-Mile Logistics
-- Restaurants
-- Menus
-- Orders
-- Fulfillment
-- Courier
-- OAuth2
+- [Uber Eats Integration Activation API](https://apis.io/apis/uber-eats/integration-activation/) — The Integration Activation API suite onboards merchant stores onto a partner's Uber Eats integration, connecting Uber store identifiers to a partner…
+- [Uber Eats Menu API](https://apis.io/apis/uber-eats/menu-api/) — The Menu API suite lets integrations retrieve and upsert full menus for a store and update individual menu items, modifier groups, prices, suspensions, and…
+- [Uber Eats Order API](https://apis.io/apis/uber-eats/order-api/) — The Order API suite handles inbound Uber Eats orders, including order accept/deny, status updates, item-level adjustments, and cancellation flows. Orders…
+- [Uber Eats Delivery Partner API](https://apis.io/apis/uber-eats/delivery-partner/) — The Delivery Partner API suite handles delivery fulfillment by Uber couriers for Uber Eats orders, including courier assignment, tracking, and status…
+- [Uber Eats Delivery BYOC API](https://apis.io/apis/uber-eats/delivery-byoc/) — The Delivery BYOC ("Bring Your Own Courier") API suite supports merchants and marketplace partners that use their own delivery fleet, exchanging assignment,…
+- [Uber Eats Promotions API](https://apis.io/apis/uber-eats/promotions/) — The Promotions API suite creates and manages marketing campaigns and discounts on Uber Eats stores, including campaign lifecycle, targeting, and reporting.
+- [Uber Eats Reporting API](https://apis.io/apis/uber-eats/reporting/) — The Reporting API suite returns transactional, financial, and performance reports for Uber Eats stores, used by merchants and marketplace partners for…
+- [Uber Direct Organizations API](https://apis.io/apis/uber-eats/uber-direct-organizations/) — The Organizations API lets Uber Direct partners manage parent organizations and child accounts (e.g. multi-tenant merchants), including provisioning of API…
+- [Uber Direct Courier Pick & Pack API](https://apis.io/apis/uber-eats/uber-direct-pick-and-pack/) — The Courier Pick & Pack API supports shop-and-pay style deliveries where the courier shops on behalf of the customer, including item lists, substitutions,…
+- [Uber Direct Refund API](https://apis.io/apis/uber-eats/uber-direct-refund/) — The Refund API supports refund requests on completed Uber Direct deliveries, including the corresponding webhook events that notify merchants of refund…
+- [Uber Direct Business Location Management API](https://apis.io/apis/uber-eats/uber-direct-business-locations/) — The Business Location Management API administers physical pickup locations associated with Uber Direct accounts, used for routing and dispatch.
+- [Uber Eats & Direct Webhooks](https://apis.io/apis/uber-eats/webhooks/) — Both Uber Eats and Uber Direct send webhook events for order lifecycle, courier updates, refunds, shopping progress, and delivery status. Partners register…
+- [Uber OAuth 2.0](https://apis.io/apis/uber-eats/oauth/) — Uber APIs are authenticated using OAuth 2.0. Server-to-server integrations use the client_credentials grant; user-facing integrations use the…
+- [Uber Eats Customers API](https://apis.io/apis/uber-eats/uber-eats-customers-api/) — The Customers API from Uber Eats — 5 operation(s) for customers.
+- [Uber Eats API](https://apis.io/apis/uber-eats/uber-eats-eats-api/) — The Eats API from Uber Eats — 9 operation(s) for eats.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-06-03
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Uber Eats Integration Activation API
+GraphQL schemas.
 
-The Integration Activation API suite onboards merchant stores onto
-a partner's Uber Eats integration, connecting Uber store identifiers
-to a partner platform and enabling subsequent menu, order, and
-store API access.
+- [Moved to /providers/uber-eats/](https://apis.io/graphqls/uber-eats/uber-eats-graphql/)
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/integration_activation_suite](https://developer.uber.com/docs/eats/references/api/integration_activation_suite)
-- **Base URL:** `https://api.uber.com`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Onboarding
-- Activation
-- Merchant
+- [Uber Eats Agentic Access](https://apis.io/agentic-access/uber-eats/uber-eats-agentic-access/)
 
-#### Properties
+#### JSON Schema (13)
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/integration_activation_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### Uber Eats Store API
+- [Menu](https://apis.io/schemas/uber-eats/eats-menu/)
+- [MenuItem](https://apis.io/schemas/uber-eats/eats-menu-item/)
+- [Order](https://apis.io/schemas/uber-eats/eats-order/)
+- [Store](https://apis.io/schemas/uber-eats/eats-store/)
+- [StoreStatus](https://apis.io/schemas/uber-eats/eats-store-status/)
+- [DeliveryQuoteReq](https://apis.io/schemas/uber-eats/uber-direct-delivery-quote-req/)
+- [DeliveryQuoteResp](https://apis.io/schemas/uber-eats/uber-direct-delivery-quote-resp/)
+- [DeliveryReq](https://apis.io/schemas/uber-eats/uber-direct-delivery-req/)
+- [DeliveryResp](https://apis.io/schemas/uber-eats/uber-direct-delivery-resp/)
+- [ManifestItem](https://apis.io/schemas/uber-eats/uber-direct-manifest-item/)
+- [PODReq](https://apis.io/schemas/uber-eats/uber-direct-podreq/)
+- [PODResp](https://apis.io/schemas/uber-eats/uber-direct-podresp/)
+- [UpdateDeliveryReq](https://apis.io/schemas/uber-eats/uber-direct-update-delivery-req/)
 
-The Store API suite manages store status (online/offline), business
-hours, holiday schedules, and store configuration on Uber Eats. It
-lets POS and marketplace integrations programmatically pause and
-resume locations and update operating hours.
+#### JSON Structure (13)
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/store_suite](https://developer.uber.com/docs/eats/references/api/store_suite)
-- **Base URL:** `https://api.uber.com`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Eats Menu Item Structure](https://apis.io/json-structure/uber-eats/eats-menu-item-structure/)
+- [Eats Menu Structure](https://apis.io/json-structure/uber-eats/eats-menu-structure/)
+- [Eats Order Structure](https://apis.io/json-structure/uber-eats/eats-order-structure/)
+- [Eats Store Status Structure](https://apis.io/json-structure/uber-eats/eats-store-status-structure/)
+- [Eats Store Structure](https://apis.io/json-structure/uber-eats/eats-store-structure/)
+- [Uber Direct Delivery Quote Req Structure](https://apis.io/json-structure/uber-eats/uber-direct-delivery-quote-req-structure/)
+- [Uber Direct Delivery Quote Resp Structure](https://apis.io/json-structure/uber-eats/uber-direct-delivery-quote-resp-structure/)
+- [Uber Direct Delivery Req Structure](https://apis.io/json-structure/uber-eats/uber-direct-delivery-req-structure/)
+- [Uber Direct Delivery Resp Structure](https://apis.io/json-structure/uber-eats/uber-direct-delivery-resp-structure/)
+- [Uber Direct Manifest Item Structure](https://apis.io/json-structure/uber-eats/uber-direct-manifest-item-structure/)
+- [Uber Direct Podreq Structure](https://apis.io/json-structure/uber-eats/uber-direct-podreq-structure/)
+- [Uber Direct Podresp Structure](https://apis.io/json-structure/uber-eats/uber-direct-podresp-structure/)
+- [Uber Direct Update Delivery Req Structure](https://apis.io/json-structure/uber-eats/uber-direct-update-delivery-req-structure/)
 
-- Stores
-- Hours
-- Status
-- Location
+#### JSON-LD (2)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/store_suite)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/uber-eats/refs/heads/main/openapi/uber-eats-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Uber Eats Eats Context](https://apis.io/jsonld/uber-eats/uber-eats-eats-context/)
+- [Uber Eats Uber Direct Context](https://apis.io/jsonld/uber-eats/uber-eats-uber-direct-context/)
 
-### Uber Eats Menu API
+#### Vocabulary (1)
 
-The Menu API suite lets integrations retrieve and upsert full menus
-for a store and update individual menu items, modifier groups,
-prices, suspensions, and availability windows.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/v2/](https://developer.uber.com/docs/eats/references/api/v2/)
-- **Base URL:** `https://api.uber.com`
+- [Uber Eats Vocabulary](https://apis.io/vocabularies/uber-eats/uber-eats-vocabulary/)
 
-#### Tags
+#### Examples (13)
 
-- Menus
-- Items
-- Modifiers
-- Pricing
+Example requests and responses.
 
-#### Properties
+- [Eats Menu Example](https://apis.io/examples/uber-eats/eats-menu-example/)
+- [Eats Menu Item Example](https://apis.io/examples/uber-eats/eats-menu-item-example/)
+- [Eats Order Example](https://apis.io/examples/uber-eats/eats-order-example/)
+- [Eats Store Example](https://apis.io/examples/uber-eats/eats-store-example/)
+- [Eats Store Status Example](https://apis.io/examples/uber-eats/eats-store-status-example/)
+- [Uber Direct Delivery Quote Req Example](https://apis.io/examples/uber-eats/uber-direct-delivery-quote-req-example/)
+- [Uber Direct Delivery Quote Resp Example](https://apis.io/examples/uber-eats/uber-direct-delivery-quote-resp-example/)
+- [Uber Direct Delivery Req Example](https://apis.io/examples/uber-eats/uber-direct-delivery-req-example/)
+- [Uber Direct Delivery Resp Example](https://apis.io/examples/uber-eats/uber-direct-delivery-resp-example/)
+- [Uber Direct Manifest Item Example](https://apis.io/examples/uber-eats/uber-direct-manifest-item-example/)
+- [Uber Direct Podreq Example](https://apis.io/examples/uber-eats/uber-direct-podreq-example/)
+- [Uber Direct Podresp Example](https://apis.io/examples/uber-eats/uber-direct-podresp-example/)
+- [Uber Direct Update Delivery Req Example](https://apis.io/examples/uber-eats/uber-direct-update-delivery-req-example/)
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/v2/)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (4)
 
-### Uber Eats Order API
+Postman and Open Collection request collections.
 
-The Order API suite handles inbound Uber Eats orders, including
-order accept/deny, status updates, item-level adjustments, and
-cancellation flows. Orders are typically delivered to integrations
-via webhooks and acknowledged/fulfilled through this API.
+- [Uber Direct (DaaS) API](https://apis.io/collections/uber-eats/open-uber-direct/)
+- [Uber Eats Marketplace API](https://apis.io/collections/uber-eats/open-uber-eats/)
+- [Uber Direct (DaaS) Customers API](https://apis.io/collections/uber-eats/open-uber-eats-customers-api/)
+- [Uber Direct (DaaS) Customers Eats API](https://apis.io/collections/uber-eats/open-uber-eats-eats-api/)
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/order_suite](https://developer.uber.com/docs/eats/references/api/order_suite)
-- **Base URL:** `https://api.uber.com`
+#### Governance rules (2)
 
-#### Tags
+Spectral rulesets for the provider's contracts.
 
-- Orders
-- Fulfillment
-- Webhooks
-- POS
+- [Uber Eats — jsonschema rules](https://apis.io/rules/uber-eats/uber-eats-jsonschema-spectral-rules/)
+- [Uber Eats API Rules](https://apis.io/rules/uber-eats/uber-eats-rules/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/order_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-### Uber Eats Delivery Partner API
+- [Uber Eats Authentication](https://apis.io/security/uber-eats/uber-eats-authentication/)
+- [Uber Eats Domain Security](https://apis.io/security/uber-eats/uber-eats-domain-security/)
 
-The Delivery Partner API suite handles delivery fulfillment by
-Uber couriers for Uber Eats orders, including courier assignment,
-tracking, and status updates surfaced back to the merchant
-integration.
+#### OAuth scopes (1)
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/delivery_partner_suite](https://developer.uber.com/docs/eats/references/api/delivery_partner_suite)
-- **Base URL:** `https://api.uber.com`
+The permissions the API asks for.
 
-#### Tags
+- [Uber Eats Scopes](https://apis.io/scopes/uber-eats/uber-eats-scopes/)
 
-- Delivery
-- Couriers
-- Tracking
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/delivery_partner_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Uber Eats Plans Pricing](https://apis.io/plans/uber-eats/uber-eats-plans-pricing/)
 
-### Uber Eats Delivery BYOC API
+#### Rate limits (1)
 
-The Delivery BYOC ("Bring Your Own Courier") API suite supports
-merchants and marketplace partners that use their own delivery
-fleet, exchanging assignment, status, and proof-of-delivery
-information with Uber Eats.
+Published request limits.
 
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/delivery_byoc_suite](https://developer.uber.com/docs/eats/references/api/delivery_byoc_suite)
-- **Base URL:** `https://api.uber.com`
+- [Uber Eats Rate Limits](https://apis.io/rate-limits/uber-eats/uber-eats-rate-limits/)
 
-#### Tags
+#### FinOps (1)
 
-- BYOC
-- Own Fleet
-- Delivery
+What the API costs to run, by operation.
 
-#### Properties
+- [Uber Eats Finops](https://apis.io/finops/uber-eats/uber-eats-finops/)
 
-- [Documentation](https://developer.uber.com/docs/eats/references/api/delivery_byoc_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+## Where to find this API
 
-### Uber Eats Promotions API
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-The Promotions API suite creates and manages marketing campaigns
-and discounts on Uber Eats stores, including campaign lifecycle,
-targeting, and reporting.
-
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/promotions_suite](https://developer.uber.com/docs/eats/references/api/promotions_suite)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Promotions
-- Campaigns
-- Marketing
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/eats/references/api/promotions_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Eats Reporting API
-
-The Reporting API suite returns transactional, financial, and
-performance reports for Uber Eats stores, used by merchants and
-marketplace partners for reconciliation and analytics.
-
-- **Human URL:** [https://developer.uber.com/docs/eats/references/api/reporting_suite](https://developer.uber.com/docs/eats/references/api/reporting_suite)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Reporting
-- Analytics
-- Financials
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/eats/references/api/reporting_suite)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Direct (Deliveries) API
-
-Uber Direct exposes Uber's courier network as a delivery-as-a-service
-API. Merchants request a delivery (or quote), Uber dispatches a
-courier, and the merchant receives webhook notifications throughout
-the lifecycle. The API supports proof of delivery, geocoding,
-delivery windows, and pincode validation.
-
-- **Human URL:** [https://developer.uber.com/docs/deliveries/overview](https://developer.uber.com/docs/deliveries/overview)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Uber Direct
-- Last-Mile
-- Couriers
-- Deliveries
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/deliveries/overview)
-- [API Reference](https://developer.uber.com/docs/deliveries/references/api)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/uber-eats/refs/heads/main/openapi/uber-direct-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [SDK](https://www.npmjs.com/package/uber-direct)
-- [Code Examples](https://github.com/uber/uber-direct-sdk-samples)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Direct Organizations API
-
-The Organizations API lets Uber Direct partners manage parent
-organizations and child accounts (e.g. multi-tenant merchants),
-including provisioning of API credentials and store-level access.
-
-- **Human URL:** [https://developer.uber.com/docs/deliveries/references/api/organizations](https://developer.uber.com/docs/deliveries/references/api/organizations)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Organizations
-- Multi-Tenant
-- Provisioning
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/deliveries/references/api/organizations)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Direct Courier Pick & Pack API
-
-The Courier Pick & Pack API supports shop-and-pay style deliveries
-where the courier shops on behalf of the customer, including item
-lists, substitutions, and shopping progress events.
-
-- **Human URL:** [https://developer.uber.com/docs/deliveries/references/api/pick-and-pack](https://developer.uber.com/docs/deliveries/references/api/pick-and-pack)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Pick and Pack
-- Shopping
-- Grocery
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/deliveries/references/api/pick-and-pack)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Direct Refund API
-
-The Refund API supports refund requests on completed Uber Direct
-deliveries, including the corresponding webhook events that notify
-merchants of refund outcomes.
-
-- **Human URL:** [https://developer.uber.com/docs/deliveries/references/api/refunds](https://developer.uber.com/docs/deliveries/references/api/refunds)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Refunds
-- Disputes
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/deliveries/references/api/refunds)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Direct Business Location Management API
-
-The Business Location Management API administers physical pickup
-locations associated with Uber Direct accounts, used for routing
-and dispatch.
-
-- **Human URL:** [https://developer.uber.com/docs/deliveries/references/api/locations](https://developer.uber.com/docs/deliveries/references/api/locations)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Locations
-- Pickup
-- Stores
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/deliveries/references/api/locations)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber Eats & Direct Webhooks
-
-Both Uber Eats and Uber Direct send webhook events for order
-lifecycle, courier updates, refunds, shopping progress, and
-delivery status. Partners register webhook URLs in the Uber
-Developer Portal and verify signatures on each delivery.
-
-- **Human URL:** [https://developer.uber.com/docs/eats/guides/webhooks](https://developer.uber.com/docs/eats/guides/webhooks)
-- **Base URL:** `https://api.uber.com`
-
-#### Tags
-
-- Webhooks
-- Events
-- Notifications
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/eats/guides/webhooks)
-- [Direct Webhooks](https://developer.uber.com/docs/deliveries/guides/webhooks)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Uber OAuth 2.0
-
-Uber APIs are authenticated using OAuth 2.0. Server-to-server
-integrations use the client_credentials grant; user-facing
-integrations use the authorization_code grant with PKCE. Tokens
-are obtained from the Uber OAuth token endpoint and scoped per
-product (Eats, Direct, Riders, etc.).
-
-- **Human URL:** [https://developer.uber.com/docs/eats/guides/authentication](https://developer.uber.com/docs/eats/guides/authentication)
-- **Base URL:** `https://auth.uber.com/oauth/v2`
-
-#### Tags
-
-- OAuth2
-- Authentication
-- Client Credentials
-
-#### Properties
-
-- [Documentation](https://developer.uber.com/docs/eats/guides/authentication)
-- [Token Endpoint](https://auth.uber.com/oauth/v2/token)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/uber-eats.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-eats.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Website](https://www.uber.com/us/en/business/products/eats/)
-- [GitHub Organization](https://github.com/uber)
-- [SDK](https://github.com/uber/uber-direct-sdk)
-- [Developer Portal](https://developer.uber.com/)
+- [Website](https://www.ubereats.com/)
 - [Documentation](https://developer.uber.com/docs)
-- [Uber Eats Docs](https://developer.uber.com/docs/eats/introduction)
-- [Uber Direct Docs](https://developer.uber.com/docs/deliveries/overview)
-- [Authentication](https://developer.uber.com/docs/eats/guides/authentication)
-- [Webhooks](https://developer.uber.com/docs/eats/guides/webhooks)
-- [Dashboard](https://developer.uber.com/dashboard)
-- [Terms of Service](https://developer.uber.com/docs/riders/policies/legal)
 - [Blog](https://www.uber.com/newsroom/)
-- [Status](https://status.uber.com/)
-- [Spectral Rules](rules/uber-eats-rules.yml)
-- [Vocabulary](vocabulary/uber-eats-vocabulary.yml)
-- [Plans](plans/uber-eats-plans-pricing.yml)
-- [Rate Limits](rate-limits/uber-eats-rate-limits.yml)
-- [Fin Ops](finops/uber-eats-finops.yml)
+- [Terms of service](https://developer.uber.com/docs/riders/policies/legal)
+- [GitHub](https://github.com/uber)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 46.9** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.8 |
+| Contract governance | 27.3 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 18.4 |
+
+**Agent readiness 31.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uber-eats/](https://apis.io/providers/uber-eats/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Uber Eats: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uber-eats/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
