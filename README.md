@@ -76,7 +76,7 @@ delivery, refunds, pick-and-pack, and webhook notifications. All APIs
 are RESTful, JSON, and gated by OAuth 2.0 client credentials issued
 from the Uber Developer Portal.
 
-**Areas:** Uber Eats · Uber Direct · Food Delivery · Last Mile Delivery · Restaurant · Menus · Order · Fulfillment · Couriers · Authentication · Delivery
+**Areas:** Uber Eats · Uber Direct · Food Delivery · Last Mile Delivery · Restaurant · Menus · Order · Fulfillment · Couriers · OAuth · Delivery · Authentication
 
 ## Uber Eats on APIs.io
 
@@ -104,19 +104,13 @@ Everything profiled for Uber Eats is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/uber-eats/](https://apis.io/graphqls/uber-eats/uber-eats-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Uber Eats Agentic Access](https://apis.io/agentic-access/uber-eats/uber-eats-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (24)
 
 The data models the API reads and writes.
 
@@ -133,6 +127,17 @@ The data models the API reads and writes.
 - [PODReq](https://apis.io/schemas/uber-eats/uber-direct-podreq/)
 - [PODResp](https://apis.io/schemas/uber-eats/uber-direct-podresp/)
 - [UpdateDeliveryReq](https://apis.io/schemas/uber-eats/uber-direct-update-delivery-req/)
+- [DeliveryQuoteReq](https://apis.io/schemas/uber-eats/uber-eats-delivery-quote-req/)
+- [DeliveryQuoteResp](https://apis.io/schemas/uber-eats/uber-eats-delivery-quote-resp/)
+- [DeliveryReq](https://apis.io/schemas/uber-eats/uber-eats-delivery-req/)
+- [DeliveryResp](https://apis.io/schemas/uber-eats/uber-eats-delivery-resp/)
+- [Menu](https://apis.io/schemas/uber-eats/uber-eats-menu/)
+- [MenuItem](https://apis.io/schemas/uber-eats/uber-eats-menu-item/)
+- [Order](https://apis.io/schemas/uber-eats/uber-eats-order/)
+- [PODReq](https://apis.io/schemas/uber-eats/uber-eats-podreq/)
+- [Store](https://apis.io/schemas/uber-eats/uber-eats-store/)
+- [StoreStatus](https://apis.io/schemas/uber-eats/uber-eats-store-status/)
+- [UpdateDeliveryReq](https://apis.io/schemas/uber-eats/uber-eats-update-delivery-req/)
 
 #### JSON Structure (13)
 
@@ -152,10 +157,11 @@ Data models expressed in JSON Structure.
 - [Uber Direct Podresp Structure](https://apis.io/json-structure/uber-eats/uber-direct-podresp-structure/)
 - [Uber Direct Update Delivery Req Structure](https://apis.io/json-structure/uber-eats/uber-direct-update-delivery-req-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Uber Eats Context](https://apis.io/jsonld/uber-eats/uber-eats-context/)
 - [Uber Eats Eats Context](https://apis.io/jsonld/uber-eats/uber-eats-eats-context/)
 - [Uber Eats Uber Direct Context](https://apis.io/jsonld/uber-eats/uber-eats-uber-direct-context/)
 
@@ -191,6 +197,13 @@ Postman and Open Collection request collections.
 - [Uber Eats Marketplace API](https://apis.io/collections/uber-eats/open-uber-eats/)
 - [Uber Direct (DaaS) Customers API](https://apis.io/collections/uber-eats/open-uber-eats-customers-api/)
 - [Uber Direct (DaaS) Customers Eats API](https://apis.io/collections/uber-eats/open-uber-eats-eats-api/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Uber Eats Customers Api Phrasing Overlay](https://apis.io/overlays/uber-eats/uber-eats-customers-api-phrasing-overlay/)
+- [Uber Eats Eats Api Phrasing Overlay](https://apis.io/overlays/uber-eats/uber-eats-eats-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -236,24 +249,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ubereats.com/)
 - [Documentation](https://developer.uber.com/docs)
+- [Sign up](https://merchants.ubereats.com/s/signup/)
+- [Support](https://help.ubereats.com/)
 - [Blog](https://www.uber.com/newsroom/)
 - [Terms of service](https://developer.uber.com/docs/riders/policies/legal)
 - [GitHub](https://github.com/uber)
 
 ## API Evangelist rating
 
-**Kin Score 46.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 60.8 |
+| Contract quality | 62.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 15.8 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 31.8** — agent-ready
+**Agent readiness 28.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -266,7 +281,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -278,8 +293,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uber-eats/](https://apis.io/providers/uber-eats/).
 
