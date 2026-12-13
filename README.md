@@ -104,6 +104,12 @@ Everything profiled for Uber Eats is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Uber Eats Webhooks](https://apis.io/asyncapis/uber-eats/uber-eats-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -249,6 +255,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ubereats.com/)
 - [Documentation](https://developer.uber.com/docs)
+- [Getting started](https://developer.uber.com/docs/eats/guides/getting-started)
 - [Sign up](https://merchants.ubereats.com/s/signup/)
 - [Support](https://help.ubereats.com/)
 - [Blog](https://www.uber.com/newsroom/)
